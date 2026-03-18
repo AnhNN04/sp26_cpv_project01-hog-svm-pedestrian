@@ -1,0 +1,39 @@
+# =========================
+# MacOS Specific
+# ========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# =========================
+# Python & Môi trường ảo
+# =========================
+pycache/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# =========================
+# IDEs & Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Dữ liệu & Kết quả của Dự án
+# (BẮT BUỘC PHẢI BỎ QUA ĐỂ TRÁNH TRÀN GITHUB)
+# =========================
+# 1. Thư mục chứa Dataset gốc và ảnh đã xử lý
+inriadata/
+# 2. Các file trọng số mô hình (dung lượng lớn)
+models/*.pkl
+# 3. Các ảnh kết quả sinh ra khi chạy code
+result_*.jpg
+error_analysis/
+# 4. Tài liệu yêu cầu dự án file .pdf
+docs/requirements.pdf
